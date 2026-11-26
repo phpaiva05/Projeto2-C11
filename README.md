@@ -1,4 +1,4 @@
-# Projeto 2 — C11 / Análise de Dados (Inatel)
+# Projeto 2 — C11 / Análise de Dados 
 
 **Análise e Previsão de Séries Temporais: Preço do Petróleo Brent (1987–2022)**
 
